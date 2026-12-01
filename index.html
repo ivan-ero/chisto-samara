@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Чисто — уборка квартир и коттеджей в Самаре от 2 490 ₽</title>
+  <meta name="description" content="Уборка студий, квартир и коттеджей в Самаре. Выезд в день обращения, цена фиксируется заранее, оплата после уборки. −20% на первую уборку с сайта.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ ИКОНКИ ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4 2-15ZM9 13l9-6-7 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-vk" viewBox="0 0 24 24"><path d="M3 7h3c.6 3.4 2.2 5.4 3.5 5.8V7h3v3.6C14 10.3 15.6 8.5 16.2 7h3c-.5 2.4-2.3 4.2-3.6 5 1.3.6 3.3 2.2 4.1 5h-3.3c-.7-1.8-2.1-3.1-3.9-3.3V17h-.4C6.6 17 3.4 13.2 3 7Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+    <symbol id="i-max" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8.5 15V9.5l3.5 4 3.5-4V15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-ruble" viewBox="0 0 24 24"><path d="M9 20V4h4.5a4 4 0 0 1 0 8H7m0 4h8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sofa" viewBox="0 0 24 24"><path d="M4 11V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3M3 12a1.5 1.5 0 0 1 3 0v2h12v-2a1.5 1.5 0 0 1 3 0v5H3v-5Zm2 5v2m14-2v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+
+    <!-- жильё -->
+    <symbol id="h-studio" viewBox="0 0 80 64"><path d="M14 58V16a4 4 0 0 1 4-4h44a4 4 0 0 1 4 4v42M6 58h68" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M23 23h14v14H23zM30 23v14M47 58V34h11v24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></symbol>
+    <symbol id="h-flat" viewBox="0 0 80 64"><path d="M8 58V20h24v38M32 58V6h40v52M3 58h74" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 29h10M15 39h10M15 49h10M41 16h8v8h-8zM56 16h8v8h-8zM41 32h8v8h-8zM56 32h8v8h-8zM48 58V48h9v10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></symbol>
+    <symbol id="h-house" viewBox="0 0 80 64"><path d="M6 32 32 10l26 22M12 28v30h40V28M52 40h20v18M3 58h74" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 58V42h13v16M27 27h10v8H27zM58 47h8v11M44 14V8h7v12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ ШАПКА ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="Чисто — на главную"><span class="logo__mark"></span>Чисто</a>
+    <nav class="nav" id="nav">
+      <a href="#prices">Цены</a>
+      <a href="#calc">Калькулятор</a>
+      <a href="#services">Услуги</a>
+      <a href="#results">До / после</a>
+      <a href="#reviews">Отзывы</a>
+    </nav>
+    <div class="header__contacts">
+      <a class="header__phone" href="tel:+78005005831"><svg><use href="#i-phone"/></svg>+7 (800) 500-58-31</a>
+      <button class="header__callback" data-modal-open>Заказать звонок</button>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ 1. HERO + ЦЕНЫ ============ -->
+<section class="hero" data-foam>
+  <div class="hero__veil"></div>
+  <div class="hero__bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <div class="container">
+    <div class="hero__top">
+      <div>
+        <div class="hero__badge reveal"><span class="pulse"></span>Самара · выезд в день обращения</div>
+        <h1 class="hero__title reveal">Вернитесь домой <span class="grad">в чистоту</span></h1>
+        <p class="hero__lead reveal">Уборка квартир и коттеджей. Своя техника Kärcher, цена фиксируется заранее, оплата после уборки.</p>
+        <div class="hero__actions reveal">
+          <a href="#calc" class="btn btn--primary">Рассчитать за 30 секунд <svg><use href="#i-arrow"/></svg></a>
+          <a href="tel:+78005005831" class="btn btn--white"><svg><use href="#i-phone"/></svg>Позвонить</a>
+        </div>
+      </div>
+      <div class="sticker reveal" aria-label="Скидка 20% на первую уборку с сайта">
+        <svg viewBox="0 0 200 200" class="sticker__ring" aria-hidden="true">
+          <defs><path id="ring" d="M100 100m-76 0a76 76 0 1 1 152 0a76 76 0 1 1-152 0"/></defs>
+          <text><textPath href="#ring" textLength="470">СКИДКА НА ПЕРВУЮ УБОРКУ • ТОЛЬКО С САЙТА •</textPath></text>
+        </svg>
+        <b>−20%</b>
+      </div>
+    </div>
+
+    <div class="plans" id="prices">
+      <article class="plan glow plan--aqua reveal">
+        <div class="plan__head"><h2>Студия</h2><svg class="plan__icon"><use href="#h-studio"/></svg></div>
+        <p class="plan__meta">до 40 м² · 2–3 часа</p>
+        <p class="plan__price"><small>от</small> 2 490 ₽</p>
+        <p class="plan__sale">с сайта — <b>1 990 ₽</b></p>
+        <ul class="plan__list">
+          <li><svg><use href="#i-check"/></svg>Пыль, полы, санузел</li>
+          <li><svg><use href="#i-check"/></svg>Кухонные поверхности</li>
+          <li><svg><use href="#i-check"/></svg>Пылесосим и выносим мусор</li>
+        </ul>
+        <button class="plan__btn" data-pick="support" data-area="40">Выбрать <svg><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="plan glow plan--blue reveal">
+        <span class="plan__tag">Для всей семьи</span>
+        <div class="plan__head"><h2>Большая квартира</h2><svg class="plan__icon"><use href="#h-flat"/></svg></div>
+        <p class="plan__meta">от 80 м² · 4–6 часов</p>
+        <p class="plan__price"><small>от</small> 5 990 ₽</p>
+        <p class="plan__sale">с сайта — <b>4 790 ₽</b></p>
+        <ul class="plan__list">
+          <li><svg><use href="#i-check"/></svg>Все комнаты, кухня, санузлы</li>
+          <li><svg><use href="#i-check"/></svg>Своя техника Kärcher</li>
+          <li><svg><use href="#i-check"/></svg>Безопасно для детей и питомцев</li>
+        </ul>
+        <button class="plan__btn" data-pick="support" data-area="100">Выбрать <svg><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="plan glow plan--lemon reveal">
+        <div class="plan__head"><h2>Коттедж</h2><svg class="plan__icon"><use href="#h-house"/></svg></div>
+        <p class="plan__meta">частный дом</p>
+        <p class="plan__price"><small>от</small> 12 990 ₽</p>
+        <p class="plan__sale">с сайта — <b>10 390 ₽</b></p>
+        <ul class="plan__list">
+          <li><svg><use href="#i-check"/></svg>Команда клинеров</li>
+          <li><svg><use href="#i-check"/></svg>Все этажи и лестницы</li>
+          <li><svg><use href="#i-check"/></svg>Цена фиксируется до начала</li>
+        </ul>
+        <button class="plan__btn" data-pick="support" data-area="house">Выбрать <svg><use href="#i-arrow"/></svg></button>
+      </article>
+    </div>
+    <p class="plans__note">Цены за поддерживающую уборку. Точную стоимость фиксируем до начала работ.</p>
+  </div>
+</section>
+
+<!-- ============ БЕГУЩАЯ СТРОКА ============ -->
+<div class="ticker" aria-label="1800+ уборок, 4 года работы, 250+ отзывов, 18 клинеров в штате, 92% клиентов возвращаются">
+  <div class="ticker__track" id="ticker" aria-hidden="true">
+    <span><b>1800+</b> уборок по Самаре</span><i>✦</i>
+    <span><b>4 года</b> без посредников</span><i>✦</i>
+    <span><b>250+</b> отзывов</span><i>✦</i>
+    <span><b>18</b> клинеров в штате</span><i>✦</i>
+    <span><b>92%</b> заказывают повторно</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ============ 2. КАЛЬКУЛЯТОР ============ -->
+<section class="section quiz-section" id="calc">
+  <div class="container">
+    <div class="section__head section__head--center">
+      <h2 class="h2 reveal">Ваша цена за <span class="mark">30 секунд</span></h2>
+    </div>
+
+    <div class="quiz reveal" id="quiz">
+      <div class="quiz__main">
+        <div class="quiz__progress"><i id="quizBar"></i></div>
+        <div class="quiz__stepinfo"><span id="quizStepNum">Шаг 1 из 5</span></div>
+
+        <div class="quiz__step is-active" data-step="1">
+          <h3 class="quiz__q">Какая уборка нужна?</h3>
+          <div class="options options--cards" data-field="type">
+            <button type="button" class="opt" data-value="support"><b>Поддерживающая</b><span>от 2 490 ₽</span></button>
+            <button type="button" class="opt" data-value="general"><b>Генеральная</b><span>от 4 990 ₽</span></button>
+            <button type="button" class="opt" data-value="windows"><b>Мытьё окон</b><span>от 290 ₽ / окно</span></button>
+            <button type="button" class="opt" data-value="rent"><b>Перед сдачей квартиры</b><span>от 3 990 ₽</span></button>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="2">
+          <div class="only-flat">
+            <h3 class="quiz__q">Что убираем?</h3>
+            <div class="options options--cards" data-field="area">
+              <button type="button" class="opt" data-value="40"><b>Студия / до 40 м²</b></button>
+              <button type="button" class="opt" data-value="60"><b>Квартира 41–60 м²</b></button>
+              <button type="button" class="opt" data-value="80"><b>Квартира 61–80 м²</b></button>
+              <button type="button" class="opt" data-value="100"><b>Большая, от 80 м²</b></button>
+              <button type="button" class="opt opt--wide" data-value="house"><b>Коттедж / частный дом</b></button>
+            </div>
+          </div>
+          <div class="only-windows">
+            <h3 class="quiz__q">Сколько окон?</h3>
+            <div class="stepper">
+              <button type="button" data-win="-1" aria-label="Меньше">−</button>
+              <output id="winCount">3</output>
+              <button type="button" data-win="1" aria-label="Больше">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="3">
+          <h3 class="quiz__q">Что добавить?</h3>
+          <p class="quiz__hint only-flat">Комнаты, кухня и санузел уже в цене. Отметьте, что есть.</p>
+          <div class="options options--chips" data-field="rooms" data-multi>
+            <button type="button" class="chip only-flat" data-value="Кухня">Кухня</button>
+            <button type="button" class="chip only-flat" data-value="Санузел">Санузел</button>
+            <button type="button" class="chip only-flat" data-value="Ванная">Ванная</button>
+            <button type="button" class="chip only-flat" data-value="Спальня">Спальня</button>
+            <button type="button" class="chip only-flat" data-value="Зал">Зал</button>
+            <button type="button" class="chip" data-value="balcony">Балкон <em>+590 ₽</em></button>
+            <button type="button" class="chip only-flat" data-value="sofa"><svg><use href="#i-sofa"/></svg>Диван <em>+1 490 ₽</em></button>
+            <button type="button" class="chip only-flat" data-value="carpet">Ковёр <em>+990 ₽</em></button>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="4">
+          <h3 class="quiz__q">Когда приехать?</h3>
+          <div class="options options--cards" data-field="date">
+            <button type="button" class="opt" data-value="Сегодня"><b>Сегодня</b></button>
+            <button type="button" class="opt" data-value="Завтра"><b>Завтра</b></button>
+            <button type="button" class="opt" data-value="В выходные"><b>В выходные</b></button>
+            <button type="button" class="opt" data-value="custom"><b>Выбрать дату</b></button>
+          </div>
+          <input type="date" class="input input--date" id="customDate" hidden>
+        </div>
+
+        <div class="quiz__step" data-step="5">
+          <h3 class="quiz__q">Закрепим скидку за вами</h3>
+          <form class="quiz__form" id="quizForm" novalidate>
+            <div class="fields">
+              <input class="input" name="name" placeholder="Ваше имя" autocomplete="name">
+              <input class="input" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" data-phone required>
+            </div>
+            <div class="options options--chips options--small" data-field="contact">
+              <button type="button" class="chip is-on" data-value="Звонок"><svg><use href="#i-phone"/></svg>Звонок</button>
+              <button type="button" class="chip" data-value="Telegram"><svg><use href="#i-tg"/></svg>Telegram</button>
+              <button type="button" class="chip" data-value="MAX"><svg><use href="#i-max"/></svg>MAX</button>
+            </div>
+            <button class="btn btn--primary btn--wide" type="submit">Получить расчёт −20%</button>
+            <label class="consent"><input type="checkbox" name="agree" checked> Согласен(на) с <a href="#">политикой конфиденциальности</a></label>
+          </form>
+        </div>
+
+        <div class="quiz__step quiz__done" data-step="done">
+          <div class="done__icon"><svg><use href="#i-check"/></svg></div>
+          <h3 class="quiz__q">Заявка принята!</h3>
+          <p class="quiz__hint">Менеджер свяжется с вами с 09:00 до 21:00.</p>
+        </div>
+
+        <div class="quiz__nav" id="quizNav">
+          <button type="button" class="btn btn--ghost" id="quizBack">Назад</button>
+          <button type="button" class="btn btn--primary" id="quizNext" disabled>Далее <svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+
+      <aside class="quiz__side">
+        <p class="quiz__side-label">Предварительно</p>
+        <div class="quiz__price"><s id="priceOld"></s><b id="priceNew">—</b></div>
+        <span class="discount-pill">−20% на первую уборку</span>
+        <ul class="quiz__summary" id="quizSummary"></ul>
+        <ul class="quiz__gifts">
+          <li><svg><use href="#i-lock"/></svg>Цена не изменится</li>
+          <li><svg><use href="#i-ruble"/></svg>Оплата после уборки</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. УСЛУГИ ============ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="section__head"><h2 class="h2 reveal">Что умеем</h2></div>
+
+    <div class="bento">
+      <article class="tile tile--general reveal">
+        <h3>Генеральная</h3>
+        <p class="tile__price">от 4 990 ₽</p>
+        <ul class="tags">
+          <li>Всё из поддерживающей</li><li>Техника и кухня внутри</li><li>Сложные загрязнения</li>
+          <li>Плинтусы, двери, выключатели</li><li>Труднодоступные места</li>
+        </ul>
+        <button class="tile__btn" data-pick="general" aria-label="Рассчитать генеральную уборку"><svg><use href="#i-arrow"/></svg></button>
+        <div class="tile__orb" aria-hidden="true"></div>
+      </article>
+
+      <article class="tile tile--support reveal">
+        <h3>Поддерживающая</h3>
+        <p class="tile__price">от 2 490 ₽</p>
+        <ul class="tags">
+          <li>Пыль</li><li>Полы</li><li>Санузел</li><li>Кухонные поверхности</li><li>Мусор</li><li>Пылесосим мебель и ковры</li>
+        </ul>
+        <button class="tile__btn" data-pick="support" aria-label="Рассчитать поддерживающую уборку"><svg><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="tile tile--windows reveal">
+        <h3>Мытьё окон</h3>
+        <p class="tile__price">от 290 ₽ за окно</p>
+        <ul class="tags"><li>Стёкла с двух сторон</li><li>Рамы и подоконники</li><li>Фурнитура</li></ul>
+        <button class="tile__btn" data-pick="windows" aria-label="Рассчитать мытьё окон"><svg><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="tile tile--rent reveal">
+        <h3>Перед сдачей</h3>
+        <p class="tile__price">от 3 990 ₽</p>
+        <ul class="tags"><li>Убираем запахи</li><li>Кухня и санузел</li><li>«Товарный вид»</li></ul>
+        <button class="tile__btn" data-pick="rent" aria-label="Рассчитать уборку перед сдачей"><svg><use href="#i-arrow"/></svg></button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. ДО / ПОСЛЕ ============ -->
+<section class="section section--tint" id="results">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="h2 reveal">Разница видна</h2>
+      <p class="section__note reveal">Потяните ползунок</p>
+    </div>
+
+    <!--
+      ЗАМЕНА НА РЕАЛЬНЫЕ ФОТО: положите фото в img/ и замените два <svg class="ba__img"> на
+      <img class="ba__img" src="img/before-1.jpg" alt="До"> и <img class="ba__img" src="img/after-1.jpg" alt="После">
+    -->
+    <div class="ba reveal" id="ba">
+      <div class="ba__layer ba__layer--before">
+        <svg class="ba__img" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="До уборки">
+          <use href="#scene"/>
+          <rect width="1200" height="640" fill="#6b5a3f" opacity=".3"/>
+          <g fill="#43372a" opacity=".45"><ellipse cx="300" cy="560" rx="120" ry="18"/><ellipse cx="760" cy="590" rx="160" ry="20"/><ellipse cx="980" cy="540" rx="70" ry="10"/><circle cx="210" cy="250" r="22"/><circle cx="240" cy="290" r="14"/><circle cx="880" cy="330" r="18"/><circle cx="470" cy="400" r="12"/><circle cx="700" cy="200" r="26"/></g>
+          <g fill="#2d2620" opacity=".65"><rect x="420" y="575" width="40" height="8" rx="3"/><rect x="870" y="600" width="30" height="7" rx="3"/><circle cx="620" cy="605" r="6"/><circle cx="560" cy="580" r="4"/></g>
+        </svg>
+        <span class="ba__label">До</span>
+      </div>
+      <div class="ba__layer ba__layer--after">
+        <svg class="ba__img" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="После уборки">
+          <use href="#scene"/>
+          <g class="shine" fill="#fff">
+            <path d="M330 170c2 16 8 22 24 24-16 2-22 8-24 24-2-16-8-22-24-24 16-2 22-8 24-24Z"/>
+            <path d="M820 470c1.500 11 6 15.500 17 17-11 1.500-15.500 6-17 17-1.500-11-6-15.500-17-17 11-1.500 15.500-6 17-17Z"/>
+            <path d="M1010 200c1.500 11 6 15.500 17 17-11 1.500-15.500 6-17 17-1.500-11-6-15.500-17-17 11-1.500 15.500-6 17-17Z"/>
+          </g>
+        </svg>
+        <span class="ba__label ba__label--after">После</span>
+      </div>
+      <div class="ba__handle"><span><svg viewBox="0 0 24 24"><path d="m9 6-6 6 6 6m6-12 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+      <input class="ba__range" id="baRange" type="range" min="0" max="100" value="50" aria-label="Сравнить до и после">
+    </div>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <defs>
+        <symbol id="scene" viewBox="0 0 1200 640">
+          <rect width="1200" height="640" fill="#e9f2ff"/>
+          <rect y="520" width="1200" height="120" fill="#e8c99b"/>
+          <rect y="512" width="1200" height="10" fill="#fff"/>
+          <rect x="140" y="90" width="300" height="340" rx="6" fill="#fff"/>
+          <rect x="156" y="106" width="268" height="308" fill="#9fd8ff"/>
+          <circle cx="370" cy="170" r="30" fill="#ffd84d"/>
+          <rect x="286" y="106" width="8" height="308" fill="#fff"/>
+          <rect x="120" y="430" width="340" height="14" rx="3" fill="#fff"/>
+          <rect x="600" y="150" width="200" height="140" rx="4" fill="#fff"/>
+          <rect x="614" y="164" width="172" height="112" fill="#ffd9cc"/>
+          <path d="M614 276l50-50 40 34 30-24 52 40Z" fill="#ff7a59"/>
+          <rect x="540" y="370" width="420" height="120" rx="26" fill="#2f62f5"/>
+          <rect x="560" y="330" width="380" height="90" rx="22" fill="#4b7bff"/>
+          <rect x="520" y="400" width="60" height="100" rx="22" fill="#2453dd"/>
+          <rect x="920" y="400" width="60" height="100" rx="22" fill="#2453dd"/>
+          <rect x="560" y="490" width="12" height="28" fill="#10233f"/><rect x="928" y="490" width="12" height="28" fill="#10233f"/>
+          <rect x="620" y="350" width="90" height="60" rx="14" fill="#ffd84d"/>
+          <rect x="1030" y="420" width="70" height="96" rx="10" fill="#ff7a59"/>
+          <path d="M1065 420c-30-40-40-90-10-130 0 40 10 80 10 130Zm0 0c25-40 50-70 80-80-20 30-50 60-80 80Zm0 0c-40-20-70-20-90-10 30 0 60 5 90 10Z" fill="#2fae83"/>
+          <ellipse cx="740" cy="575" rx="300" ry="34" fill="#f7efe2"/>
+        </symbol>
+      </defs>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ 5. ИГРА: ПРОТРИТЕ СТЕКЛО ============ -->
+<section class="section section--tight-b">
+  <div class="container">
+    <div class="wipe reveal" id="wipe">
+      <div class="wipe__prize">
+        <span>Ваш промокод</span>
+        <b>ЧИСТО20</b>
+        <p>−20% на первую уборку</p>
+        <button class="btn btn--primary" data-promo>Применить скидку <svg><use href="#i-arrow"/></svg></button>
+      </div>
+      <canvas class="wipe__glass" id="wipeCanvas" aria-hidden="true"></canvas>
+      <button class="wipe__skip" id="wipeSkip">Показать без протирания</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. ГАРАНТИЯ + СТРАХИ ============ -->
+<section class="trust" id="why">
+  <div class="container trust__inner">
+    <div>
+      <h2 class="h2 reveal">Не понравилось? <span class="grad grad--warm">Переделаем бесплатно</span></h2>
+      <p class="trust__lead reveal">Напишите в течение 24 часов — исправим. Что-то повредили — компенсируем или отремонтируем.</p>
+      <a href="#calc" class="btn btn--lemon reveal">Заказать с гарантией</a>
+    </div>
+    <div class="answers">
+      <div class="answer reveal" style="--c:#5ee3c1"><p>Вещи пропадут?</p><b>Свой штат и гарантия сохранности</b></div>
+      <div class="answer reveal" style="--c:#ffd84d"><p>Цена вырастет?</p><b>Фиксируем до начала работ</b></div>
+      <div class="answer reveal" style="--c:#ff7a59"><p>Уберут плохо?</p><b>Чек-лист и контроль менеджера</b></div>
+      <div class="answer reveal" style="--c:#b9a7ff"><p>Навяжут услуги?</p><b>Только то, что вы заказали</b></div>
+      <div class="answer reveal" style="--c:#7fb2ff"><p>Вредно детям и питомцам?</p><b>Средства для них безопасны</b></div>
+      <div class="answer reveal" style="--c:#ff9fc7"><p>Займёт весь день?</p><b>Обычно 2–6 часов</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. ШАГИ ============ -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section__head"><h2 class="h2 reveal">3 шага до чистоты</h2></div>
+    <div class="steps">
+      <div class="step reveal" style="--c:#2457ff"><span>1</span><h3>Узнайте цену</h3><p>Площадь, дата и время</p></div>
+      <div class="step reveal" style="--c:#ff7a59"><span>2</span><h3>Откройте дверь</h3><p>Приедем со всем своим. Можно уйти по делам</p></div>
+      <div class="step reveal" style="--c:#17b890"><span>3</span><h3>Примите и оплатите</h3><p>Менеджер проверит, всё ли понравилось</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. ОТЗЫВЫ ============ -->
+<!-- ВАЖНО: тексты ниже — шаблоны. Замените реальными отзывами перед запуском. -->
+<section class="section section--tint" id="reviews">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="h2 reveal">Говорят клиенты</h2>
+      <div class="slider-btns">
+        <button type="button" data-rev="-1" aria-label="Назад"><svg style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+        <button type="button" data-rev="1" aria-label="Вперёд"><svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="reviews" id="reviewsTrack">
+      <article class="review" style="--c:#2457ff"><p>Сэкономили мне весь выходной</p><span>Оставила ключи, ушла с детьми гулять, вернулась в чистоту.</span><footer><i>М</i>Мария</footer></article>
+      <article class="review" style="--c:#ff7a59"><p>Стало легче дышать дома</p><span>После генеральной блестят даже плинтусы и выключатели.</span><footer><i>А</i>Анна</footer></article>
+      <article class="review" style="--c:#17b890"><p>Очень аккуратные сотрудники</p><span>Две собаки и светлый диван — всё отмыли, ничего не задели.</span><footer><i>Е</i>Екатерина</footer></article>
+      <article class="review" style="--c:#8a6dff"><p>Наконец-то нормальный клининг</p><span>Цена как договорились. Теперь заказываю раз в две недели.</span><footer><i>Д</i>Дмитрий</footer></article>
+      <article class="review" style="--c:#e0559a"><p>Быстро приехали</p><span>Позвонила утром — к обеду уже убирались.</span><footer><i>О</i>Ольга</footer></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container faq-wrap">
+    <h2 class="h2 reveal">Вопросы</h2>
+    <div class="faq">
+      <details class="reveal"><summary>Можно оставить клинера одного?</summary><p>Да. Работаем своим штатом и гарантируем сохранность вещей.</p></details>
+      <details class="reveal"><summary>Нужно что-то подготовить?</summary><p>Только открыть дверь. Технику и средства привозим сами.</p></details>
+      <details class="reveal"><summary>Можно заказать на сегодня?</summary><p>Да, выезжаем в день обращения. Работаем ежедневно с 09:00 до 21:00, в выходные тоже.</p></details>
+      <details class="reveal"><summary>Когда платить?</summary><p>После уборки, когда вы приняли работу.</p></details>
+      <details class="reveal"><summary>Есть скидки постоянным клиентам?</summary><p>Да, повторные уборки для вас дешевле.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. ФИНАЛЬНЫЙ CTA ============ -->
+<section class="final">
+  <div class="container final__inner">
+    <div>
+      <h2 class="h2 reveal">Чистый дом уже сегодня</h2>
+      <p class="reveal">Оставьте номер — перезвоним и закрепим скидку 20%.</p>
+    </div>
+    <form class="final__form reveal" data-lead-form novalidate>
+      <input class="input" name="name" placeholder="Ваше имя" autocomplete="name">
+      <input class="input" name="phone" type="tel" placeholder="+7 (___) ___-__-__" data-phone required>
+      <button class="btn btn--primary btn--wide" type="submit">Получить скидку 20%</button>
+      <label class="consent"><input type="checkbox" name="agree" checked> Согласен(на) с <a href="#">политикой конфиденциальности</a></label>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a href="#top" class="logo"><span class="logo__mark"></span>Чисто</a>
+      <p class="footer__muted">Клининг в Самаре. Ежедневно 09:00–21:00</p>
+    </div>
+    <div>
+      <a class="footer__phone" href="tel:+78005005831">+7 (800) 500-58-31</a>
+      <p class="footer__muted"><svg><use href="#i-pin"/></svg>Самара, проспект Революции, 18А</p>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="Telegram"><svg><use href="#i-tg"/></svg></a>
+      <a href="#" aria-label="ВКонтакте"><svg><use href="#i-vk"/></svg></a>
+      <a href="#" aria-label="MAX"><svg><use href="#i-max"/></svg></a>
+    </div>
+  </div>
+  <div class="container footer__legal">
+    <span>ИП __________ · ИНН __________ · ОГРНИП __________</span>
+    <a href="#">Политика конфиденциальности</a>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a href="tel:+78005005831" class="mobile-cta__call" aria-label="Позвонить"><svg><use href="#i-phone"/></svg></a>
+  <a href="#calc" class="btn btn--primary">Рассчитать −20%</a>
+</div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__close" data-modal-close aria-label="Закрыть">×</button>
+    <h3 id="modalTitle">Перезвоним вам</h3>
+    <p>И посчитаем уборку со скидкой 20%.</p>
+    <form data-lead-form novalidate>
+      <input class="input" name="name" placeholder="Ваше имя">
+      <input class="input" name="phone" type="tel" placeholder="+7 (___) ___-__-__" data-phone required>
+      <button class="btn btn--primary btn--wide" type="submit">Жду звонка</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast">Спасибо! Скоро перезвоним</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
