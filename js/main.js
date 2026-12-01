@@ -37,72 +37,18 @@ async function sendLead(data) {
   return new Promise((r) => setTimeout(r, 500));
 }
 
-/* =========================================================
-   Генератор фона «мыльная пена»
-   ========================================================= */
-(function foam() {
-  const W = 1800, H = 1100;
-  const c = document.createElement('canvas');
-  c.width = W; c.height = H;
-  const ctx = c.getContext('2d');
-
-  // детерминированный random, чтобы пена всегда была одинаковой
-  let seed = 7;
-  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-
-  const g = ctx.createLinearGradient(0, 0, W, H);
-  g.addColorStop(0, '#eceded'); g.addColorStop(.5, '#dfe1e2'); g.addColorStop(1, '#e9eaea');
-  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-
-  function bubble(x, y, r, a) {
-    // тело пузыря
-    const body = ctx.createRadialGradient(x - r * .25, y - r * .3, r * .1, x, y, r);
-    body.addColorStop(0, `rgba(255,255,255,${.10 * a})`);
-    body.addColorStop(.75, `rgba(140,146,152,${.10 * a})`);
-    body.addColorStop(1, `rgba(90,96,104,${.22 * a})`);
-    ctx.fillStyle = body;
-    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
-    // светлый ободок
-    ctx.lineWidth = Math.max(1, r * .07);
-    ctx.strokeStyle = `rgba(255,255,255,${.75 * a})`;
-    ctx.beginPath(); ctx.arc(x, y, r - ctx.lineWidth / 2, 0, Math.PI * 2); ctx.stroke();
-    // тёмная внутренняя тень снизу
-    ctx.lineWidth = Math.max(.8, r * .05);
-    ctx.strokeStyle = `rgba(70,76,84,${.18 * a})`;
-    ctx.beginPath(); ctx.arc(x, y, r * .86, Math.PI * .15, Math.PI * .85); ctx.stroke();
-    // блик
-    ctx.fillStyle = `rgba(255,255,255,${.85 * a})`;
-    ctx.beginPath(); ctx.ellipse(x - r * .38, y - r * .42, r * .16, r * .09, -.7, 0, Math.PI * 2); ctx.fill();
-  }
-
-  // задний размытый слой
-  ctx.filter = 'blur(3px)';
-  for (let i = 0; i < 900; i++) bubble(rnd() * W, rnd() * H, 6 + Math.pow(rnd(), 2.2) * 70, .7);
-  ctx.filter = 'none';
-  // кластеры пены
-  for (let k = 0; k < 26; k++) {
-    const cx = rnd() * W, cy = rnd() * H, spread = 80 + rnd() * 220;
-    for (let i = 0; i < 70; i++) {
-      const ang = rnd() * Math.PI * 2, d = Math.pow(rnd(), .7) * spread;
-      bubble(cx + Math.cos(ang) * d, cy + Math.sin(ang) * d, 3 + Math.pow(rnd(), 2.5) * 46, 1);
-    }
-  }
-  // мелкая пыль пузырьков
-  for (let i = 0; i < 1400; i++) bubble(rnd() * W, rnd() * H, 1.5 + rnd() * 5, .9);
-
-  // цветные переливы на пене
-  ctx.globalCompositeOperation = 'multiply';
-  [['#a9c1ff', .15, .3], ['#b4f0de', .75, .2], ['#d9c7ff', .55, .75], ['#ffe6a6', .9, .85]].forEach(([col, x, y]) => {
-    const t = ctx.createRadialGradient(x * W, y * H, 0, x * W, y * H, W * .42);
-    t.addColorStop(0, col); t.addColorStop(1, '#ffffff');
-    ctx.fillStyle = t; ctx.fillRect(0, 0, W, H);
-  });
-  ctx.globalCompositeOperation = 'source-over';
-
-  const url = c.toDataURL('image/jpeg', .82);
-  document.querySelectorAll('[data-foam]').forEach((el) => {
-    el.style.backgroundImage = `url(${url})`;
-  });
+/* ---------- Плывущие пузыри на первом экране ---------- */
+(function bubbles() {
+  const box = document.getElementById('bubbles');
+  // [положение по горизонтали %, размер px, длительность с]
+  const set = [
+    [2, 90, 19], [7, 34, 13], [13, 56, 17], [20, 22, 11], [27, 120, 27], [34, 40, 15],
+    [41, 70, 21], [47, 26, 12], [53, 98, 24], [59, 44, 16], [64, 30, 13], [69, 130, 29],
+    [75, 52, 18], [80, 24, 11], [85, 84, 22], [90, 38, 14], [94, 62, 20], [97, 28, 12],
+  ];
+  box.innerHTML = set.map(([left, size, time], i) =>
+    `<i style="left:${left}%;width:${size}px;height:${size}px;animation-duration:${time}s;animation-delay:-${(i * 7.3) % time}s"></i>`
+  ).join('');
 })();
 
 /* ---------- Бегущая строка: дублируем содержимое для бесшовности ---------- */
@@ -125,14 +71,12 @@ ticker.innerHTML += ticker.innerHTML;
     width = cv.width = cv.clientWidth;
     const w = cv.width, h = cv.height = cv.clientHeight;
     ctx.globalCompositeOperation = 'source-over';
-    const g = ctx.createLinearGradient(0, 0, w, h);
-    g.addColorStop(0, '#dfe8f4'); g.addColorStop(.5, '#c3d1e3'); g.addColorStop(1, '#d8e0ec');
-    ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = '#c8d5ff'; ctx.fillRect(0, 0, w, h);
     for (let i = 0; i < w * h / 700; i++) {
-      ctx.fillStyle = Math.random() > .5 ? 'rgba(255,255,255,.55)' : 'rgba(90,100,115,.16)';
+      ctx.fillStyle = Math.random() > .5 ? 'rgba(255,255,255,.7)' : 'rgba(36,87,255,.18)';
       ctx.beginPath(); ctx.arc(Math.random() * w, Math.random() * h, Math.random() * 3.5, 0, 7); ctx.fill();
     }
-    ctx.fillStyle = '#0e1f3d'; ctx.textAlign = 'center';
+    ctx.fillStyle = '#000'; ctx.textAlign = 'center';
     const size = Math.min(44, w / 13);
     ctx.font = `700 ${size}px Onest, sans-serif`;
     ctx.fillText('Протрите стекло', w / 2, h / 2);
@@ -170,45 +114,6 @@ ticker.innerHTML += ticker.innerHTML;
   paint();
   document.fonts.ready.then(() => { if (!moves) { width = 0; paint(); } });
   addEventListener('resize', paint);
-})();
-
-/* ---------- Лёгкий параллакс пены в hero ---------- */
-(function heroParallax() {
-  const hero = document.querySelector('.hero');
-  if (!hero || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  if (!matchMedia('(pointer: fine) and (min-width: 1100px)').matches) return;
-  hero.style.backgroundSize = '115% auto';
-  let tx = 50, ty = 50, cx = 50, cy = 50;
-  hero.addEventListener('pointermove', (e) => {
-    const r = hero.getBoundingClientRect();
-    tx = 50 + ((e.clientX - r.left) / r.width - .5) * 6;
-    ty = 50 + ((e.clientY - r.top) / r.height - .5) * 6;
-  });
-  (function loop() {
-    cx += (tx - cx) * .05; cy += (ty - cy) * .05;
-    hero.style.backgroundPosition = `${cx}% ${cy}%`;
-    requestAnimationFrame(loop);
-  })();
-})();
-
-/* ---------- Подсветка карточек за курсором ---------- */
-(function spotlight() {
-  const cards = document.querySelectorAll('.glow');
-  if (!matchMedia('(hover: hover)').matches) return;
-  let x = 0, y = 0, queued = false;
-  document.addEventListener('pointermove', (e) => {
-    x = e.clientX; y = e.clientY;
-    if (queued) return;
-    queued = true;
-    requestAnimationFrame(() => {
-      queued = false;
-      cards.forEach((card) => {
-        const r = card.getBoundingClientRect();
-        card.style.setProperty('--x', `${x - r.left}px`);
-        card.style.setProperty('--y', `${y - r.top}px`);
-      });
-    });
-  }, { passive: true });
 })();
 
 /* ---------- Шапка, меню, мобильная кнопка ---------- */
